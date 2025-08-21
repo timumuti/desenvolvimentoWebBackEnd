@@ -26,7 +26,7 @@ public class ExemploController {
             return "ID: " + id;
         }
     
-
+    //lembrar de colocar na atividade de fixação que o professor passou, que precisa criar um em "models" uma calsse para os produtos
     // forma de obter url por meio do corpo dop codigo
     @PostMapping("/somar")
     public Integer somar (@RequestBody somaDTO dado) {
@@ -35,4 +35,5 @@ public class ExemploController {
 }
 
     
+
 
